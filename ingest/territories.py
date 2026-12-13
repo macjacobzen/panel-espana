@@ -22,6 +22,7 @@ CCAA = {
 }
 # Nombres alternativos con los que el INE puede devolver cada territorio
 ALIASES = {
+ "P35":["palmas, las"],
  "P15":["coruna, a"],"P07":["balears, illes","baleares"],"P26":["rioja, la"],"P33":["asturias, principado de"],
  "P28":["madrid, comunidad de"],"P30":["murcia, region de"],"P31":["navarra, comunidad foral de"],
  "CA08":["castilla - la mancha","castilla la mancha"],"CA04":["balears, illes"],"CA03":["asturias, principado de"],"CA13":["madrid, comunidad de"],

@@ -26,21 +26,29 @@ def fetch_ine(cat):
     for t in TERR:
         if t["level"] in cat["levels"]:
             for n in names(t): by_name[n] = t["code"]
-    by_name["total nacional"] = "ES"
+    by_name["total nacional"] = by_name["nacional"] = "ES"
     nult = cat.get("nult", 36 if cat["freq"] == "M" else 24 if cat["freq"] == "T" else 10)
     series, unmatched = {}, []
     for table in cat.get("ine_tables") or [cat["ine_table"]]:
         r = requests.get(INE.format(t=table, n=nult), timeout=90); r.raise_for_status()
-        for s in r.json():
+        data = r.json(); pasan = 0
+        for s in data:
             nombre = norm(s["Nombre"])
             if not all(norm(f) in nombre for f in cat["filters"]): continue
+            pasan += 1
             seg = first_segment(s["Nombre"])
             code = next((by_name[x] for x in [seg, *seg.split("/")] if x in by_name), None)
             if not code: unmatched.append(s["Nombre"]); continue
-            pts = [[label(cat["freq"], datetime.datetime.utcfromtimestamp(d["Fecha"]/1000)), d["Valor"]]
+            pts = [[label(cat["freq"], datetime.datetime.fromtimestamp(d["Fecha"]/1000, datetime.timezone.utc)), d["Valor"]]
                    for d in s["Data"] if d.get("Valor") is not None]
             if pts: series[code] = sorted(pts)
-    if unmatched: print(f"  ! {len(unmatched)} series sin territorio, p. ej.: {unmatched[:3]}")
+        if pasan == 0:
+            print(f"  ! tabla {table}: {len(data)} series, ninguna pasa los filtros {cat['filters']}. Ejemplos de nombres reales:")
+            for s in data[:8]: print("      -", s["Nombre"])
+    if unmatched: print(f"  ! {len(unmatched)} series sin territorio, p. ej.: {unmatched[:5]}")
+    falta = [t["code"] for t in TERR if t["level"] in cat["levels"] and t["code"] not in series]
+    if series and falta: print(f"  ! sin datos para {len(falta)} territorios: {falta[:15]}")
+    if not series: raise ValueError("no se reconoció ninguna serie")
     return series
 
 def sample(cat):
