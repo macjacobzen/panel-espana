@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indicadores de España</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--card:#f4f4f1;--ac:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#161616;--fg:#eee;--mut:#9a9a9a;--card:#222;--ac:#ff8a80}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg);padding:1.2rem;max-width:1100px;margin-inline:auto}
+h1{font-size:1.5rem;margin:.2rem 0 1rem}.filtros{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.2rem}
+button{font:inherit;padding:.5rem .9rem;border-radius:8px;border:1px solid var(--mut);background:var(--card);color:var(--fg);cursor:pointer}
+select{font:inherit;padding:.5rem;border-radius:8px;border:1px solid var(--mut);background:var(--card);color:var(--fg)}
+.area{font-size:1.1rem;margin:1.6rem 0 .7rem;padding-bottom:.3rem;border-bottom:1px solid var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1rem}
+.card{background:var(--card);border-radius:12px;padding:1rem}.card h2{font-size:.95rem;margin:0;color:var(--mut);font-weight:500}
+.val{font-size:1.9rem;font-weight:600}.cmp{font-size:.85rem;color:var(--mut)}.chart{height:150px}.na{color:var(--mut);padding:2rem 0;text-align:center}
+.pie{font-size:.75rem;color:var(--mut);margin-top:.3rem}.aviso{background:var(--card);padding:.5rem .8rem;border-radius:8px;margin-bottom:1rem;color:var(--ac)}
+</style></head><body>
+<h1>Indicadores económicos y sociales de España</h1>
+<div class="filtros"><select id="area" aria-label="Área"></select><select id="ccaa" aria-label="Comunidad autónoma"></select><select id="prov" aria-label="Provincia"></select></div>
+<div class="filtros"><button id="act">↻ Actualizar desde el INE</button><span id="estado" class="cmp"></span></div>
+<div id="aviso"></div><div id="grid"></div>
+<script>
+const $=s=>document.querySelector(s), j=u=>fetch(u).then(r=>r.json());
+const fmt=(v,u)=>v.toLocaleString("es-ES",{maximumFractionDigits:Math.abs(v)<100?1:0})+(["personas","habitantes"].includes(u)?"":u==="%"?" %":" "+u);
+let T,C,D={},A={},charts=[];
+(async()=>{
+  T=await j("data/territories.json"); C=await j("data/catalog.json"); A=await j("data/aliases.json").catch(()=>({})); $("#act").onclick=actualizar;
+  await Promise.all(C.map(async c=>D[c.id]=await j(`data/${c.id}.json`).catch(()=>null)));
+  $("#ccaa").innerHTML=T.filter(t=>t.level!=="provincia").map(t=>`<option value="${t.code}">${t.name}</option>`).join("");
+  $("#area").innerHTML=`<option value="">Todas las áreas</option>`+[...new Set(C.map(c=>c.area))].map(a=>`<option>${a}</option>`).join("");
+  $("#area").onchange=render; $("#ccaa").onchange=()=>{fillProv();render()}; $("#prov").onchange=render;
+  const h=location.hash.slice(1); if(h){const t=T.find(x=>x.code===h); if(t){ $("#ccaa").value=t.level==="provincia"?t.parent:t.code; fillProv(); if(t.level==="provincia")$("#prov").value=t.code; render(); return}}
+  fillProv(); render();
+})();
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+const lbl=(f,ms)=>{const d=new Date(ms),y=d.getUTCFullYear(),m=d.getUTCMonth()+1;return f==="M"?`${y}-${String(m).padStart(2,"0")}`:f==="T"?`${y}-T${Math.ceil(m/3)}`:String(y)};
+async function actualizar(){
+  const st=$("#estado"),btn=$("#act"); btn.disabled=true; let ok=0; const fail=[];
+  for(const c of C.filter(c=>c.ine_tables)){
+    st.textContent=`Descargando ${c.name}…`;
+    try{
+      const by={"total nacional":"ES"};
+      T.filter(t=>c.levels.includes(t.level)).forEach(t=>[norm(t.name),...(A[t.code]||[])].forEach(n=>by[n]=t.code));
+      const nult=c.nult||(c.freq==="M"?36:c.freq==="T"?24:10), series={};
+      for(const tb of c.ine_tables){
+        const r=await fetch(`https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/${tb}?nult=${nult}`);
+        if(!r.ok) throw new Error("HTTP "+r.status);
+        for(const s of await r.json()){
+          const nm=norm(s.Nombre); if(!c.filters.every(f=>nm.includes(norm(f)))) continue;
+          const seg=nm.split(".")[0].trim().replace(/^\d+\s+/,"");
+          const code=[seg,...seg.split("/")].map(x=>by[x.trim()]).find(Boolean); if(!code) continue;
+          const pts=s.Data.filter(d=>d.Valor!=null).map(d=>[lbl(c.freq,d.Fecha),d.Valor]).sort((a,b)=>a[0]<b[0]?-1:1);
+          if(pts.length) series[code]=pts;
+        }
+      }
+      if(!Object.keys(series).length) throw new Error("no se reconoció ninguna serie");
+      D[c.id]={updated:new Date().toISOString().slice(0,10),sample:false,series}; ok++;
+    }catch(e){fail.push(`${c.name}: ${e instanceof TypeError?"el navegador no permite conectar con el INE":e.message}`)}
+  }
+  render(); btn.disabled=false;
+  st.textContent=`${ok} indicadores actualizados`+(fail.length?` · Fallos: ${fail.join(" | ")}`:"");
+}
+function fillProv(){
+  const c=$("#ccaa").value, ps=T.filter(t=>t.parent===c&&t.level==="provincia");
+  $("#prov").style.display=ps.length>1?"":"none";   // CCAA uniprovinciales: sin selector
+  $("#prov").innerHTML=`<option value="">Toda la comunidad</option>`+ps.map(t=>`<option value="${t.code}">${t.name}</option>`).join("");
+}
+function serie(id,sel,ccaa){
+  const s=D[id]?.series; if(!s) return null;
+  const uni=T.filter(t=>t.parent===ccaa&&t.level==="provincia");
+  return s[sel]||(sel===ccaa&&uni.length===1?s[uni[0].code]:null);
+}
+function render(){
+  charts.forEach(c=>c.dispose()); charts=[];
+  const ccaa=$("#ccaa").value, sel=$("#prov").value||ccaa;
+  history.replaceState(null,"","#"+sel);
+  $("#aviso").innerHTML=Object.values(D).some(d=>d?.sample)?'<div class="aviso">Datos de ejemplo (ficticios): ejecuta la ingesta real para sustituirlos.</div>':"";
+  const name=T.find(t=>t.code===sel).name;
+  const card=c=>{
+    const s=serie(c.id,sel,ccaa), nat=D[c.id]?.series?.ES, last=s?.at(-1);
+    const body=!D[c.id]?`<div class="na">Aún sin datos cargados</div>`
+      :!s?`<div class="na">No disponible a este nivel territorial</div>`
+      :`<div class="val">${fmt(last[1],c.unit)}</div><div class="cmp">${last[0]} · ${name}${nat&&sel!=="ES"?` · España: ${fmt(nat.at(-1)[1],c.unit)}`:""}</div><div class="chart" id="ch-${c.id}"></div>`;
+    return `<div class="card"><h2>${c.name}</h2>${body}<div class="pie">${c.source}${D[c.id]?` · actualizado ${D[c.id].updated}`:""}</div></div>`};
+  const fa=$("#area").value;
+  $("#grid").innerHTML=[...new Set(C.map(c=>c.area))].filter(a=>!fa||a===fa).map(a=>`<h2 class="area">${a}</h2><div class="grid">${C.filter(c=>c.area===a).map(card).join("")}</div>`).join("");
+  const css=getComputedStyle(document.body);
+  C.forEach(c=>{
+    const s=serie(c.id,sel,ccaa), el=document.getElementById("ch-"+c.id); if(!s||!el) return;
+    const ch=echarts.init(el); charts.push(ch);
+    ch.setOption({grid:{left:8,right:8,top:8,bottom:20,containLabel:true},tooltip:{trigger:"axis"},
+      xAxis:{type:"category",data:s.map(p=>p[0])},yAxis:{type:"value",scale:true,splitLine:{lineStyle:{opacity:.2}}},
+      series:[{type:"line",showSymbol:false,data:s.map(p=>p[1]),color:css.getPropertyValue("--ac").trim()}]});
+  });
+}
+addEventListener("resize",()=>charts.forEach(c=>c.resize()));
+</script></body></html>
