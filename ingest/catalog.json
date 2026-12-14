@@ -187,15 +187,17 @@
   ],
   "ine_table": null,
   "filters": [
-   "ambos sexos",
-   "todas las edades"
+   "ambos sexos"
   ],
   "base": 12,
   "extensive": false,
   "ine_tables": [
    14506
   ],
-  "nult": 24
+  "nult": 24,
+  "exclude": [
+   "años"
+  ]
  },
  {
   "id": "tasa_actividad",
@@ -210,15 +212,17 @@
   ],
   "ine_table": null,
   "filters": [
-   "ambos sexos",
-   "todas las edades"
+   "ambos sexos"
   ],
   "base": 58,
   "extensive": false,
   "ine_tables": [
    65295
   ],
-  "nult": 24
+  "nult": 24,
+  "exclude": [
+   "años"
+  ]
  },
  {
   "id": "salario",
@@ -267,17 +271,16 @@
   ],
   "ine_table": null,
   "filters": [
-   "ambos sexos"
+   "total. total.",
+   "numero"
   ],
   "base": 1200000,
   "extensive": true,
   "ine_tables": [
+   59664,
    56952
   ],
-  "exclude": [
-   "extranjero",
-   "espana"
-  ],
+  "exclude": [],
   "nult": 12,
   "suma_provincias": true
  },
@@ -295,12 +298,13 @@
   ],
   "ine_table": null,
   "filters": [
-   "ambos sexos",
-   "extranjero"
+   "extranjero. total.",
+   "numero"
   ],
   "base": 120000,
   "extensive": true,
   "ine_tables": [
+   59664,
    56952
   ],
   "exclude": [],
