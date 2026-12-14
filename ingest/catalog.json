@@ -258,34 +258,54 @@
   "area": "Social",
   "name": "Población",
   "unit": "habitantes",
-  "freq": "A",
-  "source": "INE (Padrón)",
+  "freq": "T",
+  "source": "INE (Estadística Continua de Población)",
   "levels": [
    "pais",
    "ccaa",
    "provincia"
   ],
   "ine_table": null,
-  "filters": [],
+  "filters": [
+   "ambos sexos"
+  ],
   "base": 1200000,
-  "extensive": true
+  "extensive": true,
+  "ine_tables": [
+   56952
+  ],
+  "exclude": [
+   "extranjero",
+   "espana"
+  ],
+  "nult": 12,
+  "suma_provincias": true
  },
  {
   "id": "extranjeros",
   "area": "Social",
   "name": "Población extranjera",
   "unit": "habitantes",
-  "freq": "A",
-  "source": "INE (Padrón)",
+  "freq": "T",
+  "source": "INE (Estadística Continua de Población)",
   "levels": [
    "pais",
    "ccaa",
    "provincia"
   ],
   "ine_table": null,
-  "filters": [],
+  "filters": [
+   "ambos sexos",
+   "extranjero"
+  ],
   "base": 120000,
-  "extensive": true
+  "extensive": true,
+  "ine_tables": [
+   56952
+  ],
+  "exclude": [],
+  "nult": 12,
+  "suma_provincias": true
  },
  {
   "id": "arope",
