@@ -1,0 +1,256 @@
+== ipc ==  filtros: ['indice general', 'variacion anual']  excluir: []
+tabla 76141: 2968 series, 53 pasan los filtros. Primeros nombres reales:
+   · Nacional. Índice general. Índice. 
+   · Nacional. Índice general. Variación mensual. 
+   · Nacional. Índice general. Variación anual. 
+   · Nacional. Índice general. Variación en lo que va de año. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Índice. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación anual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. 
+   · Nacional. Bebidas alcohólicas y tabaco. Índice. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación mensual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación anual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. 
+   · Nacional. Vestido y calzado. Índice. 
+   · Nacional. Vestido y calzado. Variación mensual. 
+   · Nacional. Vestido y calzado. Variación anual. 
+   · Nacional. Vestido y calzado. Variación en lo que va de año. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. 
+   · Nacional. Sanidad. Índice. 
+   · Nacional. Sanidad. Variación mensual. 
+   · Nacional. Sanidad. Variación anual. 
+   · Nacional. Sanidad. Variación en lo que va de año. 
+   · Nacional. Transporte. Índice. 
+   · Nacional. Transporte. Variación mensual. 
+   · Nacional. Transporte. Variación anual. 
+   · Nacional. Transporte. Variación en lo que va de año. 
+   · Nacional. Información y comunicaciones. Índice. 
+   · Nacional. Información y comunicaciones. Variación mensual. 
+   · Nacional. Información y comunicaciones. Variación anual. 
+   · Nacional. Información y comunicaciones. Variación en lo que va de año. 
+   · Nacional. Actividades recreativas, deporte y cultura. Índice. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación mensual. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación anual. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación en lo que va de año. 
+tabla 76136: 1120 series, 20 pasan los filtros. Primeros nombres reales:
+   · Nacional. Índice general. Índice. 
+   · Nacional. Índice general. Variación mensual. 
+   · Nacional. Índice general. Variación anual. 
+   · Nacional. Índice general. Variación en lo que va de año. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Índice. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación anual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. 
+   · Nacional. Bebidas alcohólicas y tabaco. Índice. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación mensual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación anual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. 
+   · Nacional. Vestido y calzado. Índice. 
+   · Nacional. Vestido y calzado. Variación mensual. 
+   · Nacional. Vestido y calzado. Variación anual. 
+   · Nacional. Vestido y calzado. Variación en lo que va de año. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. 
+   · Nacional. Sanidad. Índice. 
+   · Nacional. Sanidad. Variación mensual. 
+   · Nacional. Sanidad. Variación anual. 
+   · Nacional. Sanidad. Variación en lo que va de año. 
+   · Nacional. Transporte. Índice. 
+   · Nacional. Transporte. Variación mensual. 
+   · Nacional. Transporte. Variación anual. 
+   · Nacional. Transporte. Variación en lo que va de año. 
+   · Nacional. Información y comunicaciones. Índice. 
+   · Nacional. Información y comunicaciones. Variación mensual. 
+   · Nacional. Información y comunicaciones. Variación anual. 
+   · Nacional. Información y comunicaciones. Variación en lo que va de año. 
+   · Nacional. Actividades recreativas, deporte y cultura. Índice. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación mensual. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación anual. 
+   · Nacional. Actividades recreativas, deporte y cultura. Variación en lo que va de año. 
+Resultado: 63 territorios. Sin datos: ['CA03', 'CA04', 'CA06', 'CA13', 'CA14', 'CA15', 'CA17', 'CA18', 'CA19']
+== tasa_paro ==  filtros: ['ambos sexos', 'todas las edades']  excluir: []
+tabla 14506: 240 series, 0 pasan los filtros. Primeros nombres reales:
+   · Tasa de paro de la población. Ambos sexos. Total Nacional. Total. 
+   · Tasa de paro de la población. Ambos sexos. Total Nacional. Menores de 25 años. 
+   · Total Nacional. Tasa de paro de la población. Ambos sexos. De 25 a 54 años. 
+   · Total Nacional. Tasa de paro de la población. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Andalucía. Total. 
+   · Tasa de paro de la población. Ambos sexos. Andalucía. Menores de 25 años. 
+   · Tasa de paro de la población. Andalucía. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Andalucía. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Aragón. Total. 
+   · Tasa de paro de la población. Ambos sexos. Aragón. Menores de 25 años. 
+   · Tasa de paro de la población. Aragón. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Aragón. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Asturias, Principado de. Total. 
+   · Tasa de paro de la población. Ambos sexos. Asturias, Principado de. Menores de 25 años. 
+   · Tasa de paro de la población. Asturias, Principado de. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Asturias, Principado de. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Balears, Illes. Total. 
+   · Tasa de paro de la población. Ambos sexos. Balears, Illes. Menores de 25 años. 
+   · Tasa de paro de la población. Balears, Illes. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Balears, Illes. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Canarias. Total. 
+   · Tasa de paro de la población. Ambos sexos. Canarias. Menores de 25 años. 
+   · Tasa de paro de la población. Canarias. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Canarias. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Cantabria. Total. 
+   · Tasa de paro de la población. Ambos sexos. Cantabria. Menores de 25 años. 
+   · Tasa de paro de la población. Cantabria. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Cantabria. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Castilla y León. Total. 
+   · Tasa de paro de la población. Ambos sexos. Castilla y León. Menores de 25 años. 
+   · Tasa de paro de la población. Castilla y León. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Castilla y León. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Castilla - La Mancha. Total. 
+   · Tasa de paro de la población. Ambos sexos. Castilla - La Mancha. Menores de 25 años. 
+   · Tasa de paro de la población. Castilla - La Mancha. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Castilla - La Mancha. Ambos sexos. De 55 y más años. 
+   · Tasa de paro de la población. Ambos sexos. Cataluña. Total. 
+   · Tasa de paro de la población. Ambos sexos. Cataluña. Menores de 25 años. 
+   · Tasa de paro de la población. Cataluña. Ambos sexos. De 25 a 54 años. 
+   · Tasa de paro de la población. Cataluña. Ambos sexos. De 55 y más años. 
+Resultado: 0 territorios. Sin datos: ['ES', 'CA01', 'CA02', 'CA03', 'CA04', 'CA05', 'CA06', 'CA07', 'CA08', 'CA09', 'CA10', 'CA11', 'CA12', 'CA13', 'CA14', 'CA15', 'CA16', 'CA17', 'CA18', 'CA19']
+== tasa_actividad ==  filtros: ['ambos sexos', 'todas las edades']  excluir: []
+tabla 65295: 420 series, 0 pasan los filtros. Primeros nombres reales:
+   · Total Nacional. Tasa de actividad. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Total Nacional. Menores de 25 años. 
+   · Total Nacional. Tasa de actividad. Ambos sexos. 25 y más años. 
+   · Total Nacional. Tasa de actividad. Ambos sexos. De 16 a 19 años. 
+   · Total Nacional. Tasa de actividad. Ambos sexos. De 20 a 24 años. 
+   · Total Nacional. Tasa de actividad. Ambos sexos. De 25 a 54 años. 
+   · Total Nacional. Tasa de actividad. Ambos sexos. De 55 y más años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Andalucía. Menores de 25 años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. 25 y más años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. De 16 a 19 años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. De 20 a 24 años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. De 25 a 54 años. 
+   · Tasa de actividad. Andalucía. Ambos sexos. De 55 y más años. 
+   · Tasa de actividad. Aragón. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Aragón. Menores de 25 años. 
+   · Tasa de actividad. Aragón. Ambos sexos. 25 y más años. 
+   · Tasa de actividad. Aragón. Ambos sexos. De 16 a 19 años. 
+   · Tasa de actividad. Aragón. Ambos sexos. De 20 a 24 años. 
+   · Tasa de actividad. Aragón. Ambos sexos. De 25 a 54 años. 
+   · Tasa de actividad. Aragón. Ambos sexos. De 55 y más años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Asturias, Principado de. Menores de 25 años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. 25 y más años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. De 16 a 19 años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. De 20 a 24 años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. De 25 a 54 años. 
+   · Tasa de actividad. Asturias, Principado de. Ambos sexos. De 55 y más años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Balears, Illes. Menores de 25 años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. 25 y más años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. De 16 a 19 años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. De 20 a 24 años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. De 25 a 54 años. 
+   · Tasa de actividad. Balears, Illes. Ambos sexos. De 55 y más años. 
+   · Tasa de actividad. Canarias. Ambos sexos. Total. 
+   · Tasa de actividad. Ambos sexos. Canarias. Menores de 25 años. 
+   · Tasa de actividad. Canarias. Ambos sexos. 25 y más años. 
+   · Tasa de actividad. Canarias. Ambos sexos. De 16 a 19 años. 
+   · Tasa de actividad. Canarias. Ambos sexos. De 20 a 24 años. 
+Resultado: 0 territorios. Sin datos: ['ES', 'CA01', 'CA02', 'CA03', 'CA04', 'CA05', 'CA06', 'CA07', 'CA08', 'CA09', 'CA10', 'CA11', 'CA12', 'CA13', 'CA14', 'CA15', 'CA16', 'CA17', 'CA18', 'CA19']
+== poblacion ==  filtros: ['ambos sexos']  excluir: ['extranjero', 'espana']
+tabla 56952: 126 series, 0 pasan los filtros. Primeros nombres reales:
+   · Balears, Illes. Total. Total. Población. Número. 
+   · Balears, Illes. Total. Hombres. Población. Número. 
+   · Balears, Illes. Total. Mujeres. Población. Número. 
+   · Balears, Illes. España. Total. Población. Número. 
+   · Balears, Illes. España. Hombres. Población. Número. 
+   · Balears, Illes. España. Mujeres. Población. Número. 
+   · Balears, Illes. Extranjero. Total. Población. Número. 
+   · Balears, Illes. Extranjero. Hombres. Población. Número. 
+   · Balears, Illes. Extranjero. Mujeres. Población. Número. 
+   · Formentera. Total. Total. Población. Número. 
+   · Formentera. Total. Hombres. Población. Número. 
+   · Formentera. Total. Mujeres. Población. Número. 
+   · Formentera. España. Total. Población. Número. 
+   · Formentera. España. Hombres. Población. Número. 
+   · Formentera. España. Mujeres. Población. Número. 
+   · Formentera. Extranjero. Total. Población. Número. 
+   · Formentera. Extranjero. Hombres. Población. Número. 
+   · Formentera. Extranjero. Mujeres. Población. Número. 
+   · Ibiza. Total. Total. Población. Número. 
+   · Ibiza. Total. Hombres. Población. Número. 
+   · Ibiza. Total. Mujeres. Población. Número. 
+   · Ibiza. España. Total. Población. Número. 
+   · Ibiza. España. Hombres. Población. Número. 
+   · Ibiza. España. Mujeres. Población. Número. 
+   · Ibiza. Extranjero. Total. Población. Número. 
+   · Ibiza. Extranjero. Hombres. Población. Número. 
+   · Ibiza. Extranjero. Mujeres. Población. Número. 
+   · Mallorca. Total. Total. Población. Número. 
+   · Mallorca. Total. Hombres. Población. Número. 
+   · Mallorca. Total. Mujeres. Población. Número. 
+   · Mallorca. España. Total. Población. Número. 
+   · Mallorca. España. Hombres. Población. Número. 
+   · Mallorca. España. Mujeres. Población. Número. 
+   · Mallorca. Extranjero. Total. Población. Número. 
+   · Mallorca. Extranjero. Hombres. Población. Número. 
+   · Mallorca. Extranjero. Mujeres. Población. Número. 
+   · Menorca. Total. Total. Población. Número. 
+   · Menorca. Total. Hombres. Población. Número. 
+   · Menorca. Total. Mujeres. Población. Número. 
+   · Menorca. España. Total. Población. Número. 
+Resultado: 0 territorios. Sin datos: ['ES', 'CA01', 'P04', 'P11', 'P14', 'P18', 'P21', 'P23', 'P29', 'P41', 'CA02', 'P22', 'P44', 'P50', 'CA03', 'P33', 'CA04', 'P07', 'CA05', 'P35', 'P38', 'CA06', 'P39', 'CA07', 'P05', 'P09', 'P24', 'P34', 'P37', 'P40', 'P42', 'P47', 'P49', 'CA08', 'P02', 'P13', 'P16', 'P19', 'P45', 'CA09', 'P08', 'P17', 'P25', 'P43', 'CA10', 'P03', 'P12', 'P46', 'CA11', 'P06', 'P10', 'CA12', 'P15', 'P27', 'P32', 'P36', 'CA13', 'P28', 'CA14', 'P30', 'CA15', 'P31', 'CA16', 'P01', 'P20', 'P48', 'CA17', 'P26', 'CA18', 'P51', 'CA19', 'P52']
+== extranjeros ==  filtros: ['ambos sexos', 'extranjero']  excluir: []
+tabla 56952: 126 series, 0 pasan los filtros. Primeros nombres reales:
+   · Balears, Illes. Total. Total. Población. Número. 
+   · Balears, Illes. Total. Hombres. Población. Número. 
+   · Balears, Illes. Total. Mujeres. Población. Número. 
+   · Balears, Illes. España. Total. Población. Número. 
+   · Balears, Illes. España. Hombres. Población. Número. 
+   · Balears, Illes. España. Mujeres. Población. Número. 
+   · Balears, Illes. Extranjero. Total. Población. Número. 
+   · Balears, Illes. Extranjero. Hombres. Población. Número. 
+   · Balears, Illes. Extranjero. Mujeres. Población. Número. 
+   · Formentera. Total. Total. Población. Número. 
+   · Formentera. Total. Hombres. Población. Número. 
+   · Formentera. Total. Mujeres. Población. Número. 
+   · Formentera. España. Total. Población. Número. 
+   · Formentera. España. Hombres. Población. Número. 
+   · Formentera. España. Mujeres. Población. Número. 
+   · Formentera. Extranjero. Total. Población. Número. 
+   · Formentera. Extranjero. Hombres. Población. Número. 
+   · Formentera. Extranjero. Mujeres. Población. Número. 
+   · Ibiza. Total. Total. Población. Número. 
+   · Ibiza. Total. Hombres. Población. Número. 
+   · Ibiza. Total. Mujeres. Población. Número. 
+   · Ibiza. España. Total. Población. Número. 
+   · Ibiza. España. Hombres. Población. Número. 
+   · Ibiza. España. Mujeres. Población. Número. 
+   · Ibiza. Extranjero. Total. Población. Número. 
+   · Ibiza. Extranjero. Hombres. Población. Número. 
+   · Ibiza. Extranjero. Mujeres. Población. Número. 
+   · Mallorca. Total. Total. Población. Número. 
+   · Mallorca. Total. Hombres. Población. Número. 
+   · Mallorca. Total. Mujeres. Población. Número. 
+   · Mallorca. España. Total. Población. Número. 
+   · Mallorca. España. Hombres. Población. Número. 
+   · Mallorca. España. Mujeres. Población. Número. 
+   · Mallorca. Extranjero. Total. Población. Número. 
+   · Mallorca. Extranjero. Hombres. Población. Número. 
+   · Mallorca. Extranjero. Mujeres. Población. Número. 
+   · Menorca. Total. Total. Población. Número. 
+   · Menorca. Total. Hombres. Población. Número. 
+   · Menorca. Total. Mujeres. Población. Número. 
+   · Menorca. España. Total. Población. Número. 
+Resultado: 0 territorios. Sin datos: ['ES', 'CA01', 'P04', 'P11', 'P14', 'P18', 'P21', 'P23', 'P29', 'P41', 'CA02', 'P22', 'P44', 'P50', 'CA03', 'P33', 'CA04', 'P07', 'CA05', 'P35', 'P38', 'CA06', 'P39', 'CA07', 'P05', 'P09', 'P24', 'P34', 'P37', 'P40', 'P42', 'P47', 'P49', 'CA08', 'P02', 'P13', 'P16', 'P19', 'P45', 'CA09', 'P08', 'P17', 'P25', 'P43', 'CA10', 'P03', 'P12', 'P46', 'CA11', 'P06', 'P10', 'CA12', 'P15', 'P27', 'P32', 'P36', 'CA13', 'P28', 'CA14', 'P30', 'CA15', 'P31', 'CA16', 'P01', 'P20', 'P48', 'CA17', 'P26', 'CA18', 'P51', 'CA19', 'P52']
