@@ -1,86 +1,86 @@
 == ipc ==  filtros: ['indice general', 'variacion anual']  excluir: []
-tabla 76141: 2968 series, 53 pasan los filtros. Primeros nombres reales:
+tabla 76141: 4452 series, 53 pasan los filtros. Primeros nombres reales:
    · Nacional. Índice general. Índice. 
    · Nacional. Índice general. Variación mensual. 
    · Nacional. Índice general. Variación anual. 
    · Nacional. Índice general. Variación en lo que va de año. 
+   · Nacional. Índice general. Repercusión mensual. 
+   · Nacional. Índice general. Repercusión en lo que va de año. 
    · Nacional. Alimentos y bebidas no alcohólicas. Índice. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación anual. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Repercusión mensual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Repercusión en lo que va de año. 
    · Nacional. Bebidas alcohólicas y tabaco. Índice. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación mensual. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación anual. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. 
+   · Nacional. Bebidas alcohólicas y tabaco. Repercusión mensual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Repercusión en lo que va de año. 
    · Nacional. Vestido y calzado. Índice. 
    · Nacional. Vestido y calzado. Variación mensual. 
    · Nacional. Vestido y calzado. Variación anual. 
    · Nacional. Vestido y calzado. Variación en lo que va de año. 
+   · Nacional. Vestido y calzado. Repercusión mensual. 
+   · Nacional. Vestido y calzado. Repercusión en lo que va de año. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Repercusión mensual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Repercusión en lo que va de año. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Repercusión mensual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Repercusión en lo que va de año. 
    · Nacional. Sanidad. Índice. 
    · Nacional. Sanidad. Variación mensual. 
    · Nacional. Sanidad. Variación anual. 
    · Nacional. Sanidad. Variación en lo que va de año. 
-   · Nacional. Transporte. Índice. 
-   · Nacional. Transporte. Variación mensual. 
-   · Nacional. Transporte. Variación anual. 
-   · Nacional. Transporte. Variación en lo que va de año. 
-   · Nacional. Información y comunicaciones. Índice. 
-   · Nacional. Información y comunicaciones. Variación mensual. 
-   · Nacional. Información y comunicaciones. Variación anual. 
-   · Nacional. Información y comunicaciones. Variación en lo que va de año. 
-   · Nacional. Actividades recreativas, deporte y cultura. Índice. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación mensual. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación anual. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación en lo que va de año. 
-tabla 76136: 1120 series, 20 pasan los filtros. Primeros nombres reales:
+tabla 76136: 1680 series, 20 pasan los filtros. Primeros nombres reales:
    · Nacional. Índice general. Índice. 
    · Nacional. Índice general. Variación mensual. 
    · Nacional. Índice general. Variación anual. 
    · Nacional. Índice general. Variación en lo que va de año. 
+   · Nacional. Índice general. Repercusión mensual. 
+   · Nacional. Índice general. Repercusión en lo que va de año. 
    · Nacional. Alimentos y bebidas no alcohólicas. Índice. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación mensual. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación anual. 
    · Nacional. Alimentos y bebidas no alcohólicas. Variación en lo que va de año. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Repercusión mensual. 
+   · Nacional. Alimentos y bebidas no alcohólicas. Repercusión en lo que va de año. 
    · Nacional. Bebidas alcohólicas y tabaco. Índice. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación mensual. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación anual. 
    · Nacional. Bebidas alcohólicas y tabaco. Variación en lo que va de año. 
+   · Nacional. Bebidas alcohólicas y tabaco. Repercusión mensual. 
+   · Nacional. Bebidas alcohólicas y tabaco. Repercusión en lo que va de año. 
    · Nacional. Vestido y calzado. Índice. 
    · Nacional. Vestido y calzado. Variación mensual. 
    · Nacional. Vestido y calzado. Variación anual. 
    · Nacional. Vestido y calzado. Variación en lo que va de año. 
+   · Nacional. Vestido y calzado. Repercusión mensual. 
+   · Nacional. Vestido y calzado. Repercusión en lo que va de año. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Índice. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación mensual. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación anual. 
    · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Variación en lo que va de año. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Repercusión mensual. 
+   · Nacional. Vivienda, agua, electricidad, gas y otros combustibles. Repercusión en lo que va de año. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Índice. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación mensual. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación anual. 
    · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Variación en lo que va de año. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Repercusión mensual. 
+   · Nacional. Muebles, artículos del hogar y artículos para el mantenimiento corriente del hogar. Repercusión en lo que va de año. 
    · Nacional. Sanidad. Índice. 
    · Nacional. Sanidad. Variación mensual. 
    · Nacional. Sanidad. Variación anual. 
    · Nacional. Sanidad. Variación en lo que va de año. 
-   · Nacional. Transporte. Índice. 
-   · Nacional. Transporte. Variación mensual. 
-   · Nacional. Transporte. Variación anual. 
-   · Nacional. Transporte. Variación en lo que va de año. 
-   · Nacional. Información y comunicaciones. Índice. 
-   · Nacional. Información y comunicaciones. Variación mensual. 
-   · Nacional. Información y comunicaciones. Variación anual. 
-   · Nacional. Información y comunicaciones. Variación en lo que va de año. 
-   · Nacional. Actividades recreativas, deporte y cultura. Índice. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación mensual. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación anual. 
-   · Nacional. Actividades recreativas, deporte y cultura. Variación en lo que va de año. 
 Resultado: 63 territorios. Sin datos: ['CA03', 'CA04', 'CA06', 'CA13', 'CA14', 'CA15', 'CA17', 'CA18', 'CA19']
 == tasa_paro ==  filtros: ['ambos sexos']  excluir: ['años']
 tabla 14506: 240 series, 20 pasan los filtros. Primeros nombres reales:
